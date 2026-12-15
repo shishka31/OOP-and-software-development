@@ -45,7 +45,7 @@
 |----------|-----------------|-------------------|---------|
 | **Identity & Consent** | Аккаунты, роли (пациент/врач/фармацевт/курьер), согласия по ФЗ-152 | `Account`, `Consent` | Platform team |
 | **Teleconsultation** | Запись, видеосессия, статусы приёма | `Appointment`, `ConsultationSession` | Clinical core team |
-| **Medical Record** | Медкарта, диагнозы, назначения, история | `PatientRecord`, `Diagnosis`, `Prescription` (черновик) | Clinical core team |
+| **Medical Record** | Медкарта, диагнозы, назначения, история | `PatientRecord`, `Diagnosis`, `Prescription` | Clinical core team |
 | **Prescribing** | Электронный рецепт: правила рецептурных препаратов, подпись врача, валидация фармацевтом | `Prescription` (Root), `PrescriptionLine` | Clinical core team |
 | **Catalog & Inventory** | Карточки препаратов, цены, остатки, аналоги, рецептурность | `Drug`, `StockItem` | Pharmacy ops team |
 | **Ordering** | Корзина, заказ, применение рецепта, оплата, страховое покрытие | `Order` (Root), `OrderLine`, `InsuranceClaim` (ссылка) | Commerce team |
