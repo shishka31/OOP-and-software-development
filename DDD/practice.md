@@ -54,7 +54,6 @@
 | **Insurance** | Взаимодействие со страховыми, выплаты | `Claim`, `Coverage` | Commerce team |
 | **Notifications** | Email/SMS/push, напоминания | `Notification` | Platform team |
 
-**Обоснование границ**:
 
 - **Язык**: «пациент» в Teleconsultation ≠ «покупатель» в Ordering ≠ «застрахованный» в Insurance; «рецепт» в Prescribing (юридический документ) ≠ «рецепт» в Ordering (ссылка-атрибут)
 - **Транзакции**: рецепт и приём атомарны внутри клинического ядра; заказ и оплата — внутри Commerce
